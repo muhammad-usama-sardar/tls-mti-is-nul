@@ -37,7 +37,7 @@ informative:
 --- abstract
 
 Mandatory-To-Implement (MTI) cipher suites in TLS 1.2 and 1.3 specifications are not post-quantum secure.
-Moreover, there might be times when the MTI cipher suites in TLS 1.2 and 1.3 specifications served a good purpose of providing a helpful interoperability baseline. It no longer seems to be the case. It is nowadays seen mostly in appeals and disputes. It is, therefore, set to NUL.
+Moreover, there might be times when the MTI cipher suites in TLS 1.2 and 1.3 specifications served a good purpose of providing a helpful interoperability baseline. It no longer seems to be the case. It is nowadays seen mostly in appeals and disputes. Therefore, there are no MTI cipher suites now.
 
 
 --- middle
@@ -49,13 +49,14 @@ Moreover, in general, formal analysis enthusiasts, specification authors, and ev
 
 > "In the absence of an application profile standard specifying otherwise [...]"
 
-To keep the working group focused on productive discussions, it is, therefore, set to NUL. That is, compliance with TLS 1.2 and 1.3 specifications no longer rests on the cipher suites in Section 9 and 9.1 of {{RFC5246}} and {{rfc9846}}, respectively.
+To keep the working group focused on productive discussions, there are no MTI cipher suites now.
+That is, compliance with TLS 1.2 and 1.3 specifications no longer rests on the cipher suites in Section 9 and 9.1 of {{RFC5246}} and {{rfc9846}}, respectively.
 
 
 # Security Considerations {#security}
 
 MTI cipher suites in {{RFC5246}} and {{rfc9846}} are not post-quantum secure.
-Forcing unused MTI cipher suites may add code size and attack surface without improving interoperability in that deployment.
+Forcing unused MTI cipher suites may add code size and attack surface without improving interoperability in the deployments.
 Security considerations of {{rfc9846}} and {{RFC5246}} and the corresponding updates remain valid.
 
 
