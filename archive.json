@@ -1,0 +1,76 @@
+{
+  "magic": "E!vIA5L86J2I",
+  "timestamp": "2026-12-10T12:20:20.259622+00:00",
+  "repo": "muhammad-usama-sardar/tls-mti-is-nul",
+  "labels": [
+    {
+      "name": "accessibility",
+      "description": "Barrier affecting people with disabilities",
+      "color": "f143ab"
+    },
+    {
+      "name": "bug",
+      "description": "Something isn't working",
+      "color": "d73a4a"
+    },
+    {
+      "name": "documentation",
+      "description": "Improvements or additions to documentation",
+      "color": "0075ca"
+    },
+    {
+      "name": "duplicate",
+      "description": "This issue or pull request already exists",
+      "color": "cfd3d7"
+    },
+    {
+      "name": "enhancement",
+      "description": "New feature or request",
+      "color": "a2eeef"
+    },
+    {
+      "name": "good first issue",
+      "description": "Good for newcomers",
+      "color": "7057ff"
+    },
+    {
+      "name": "help wanted",
+      "description": "Extra attention is needed",
+      "color": "008672"
+    },
+    {
+      "name": "invalid",
+      "description": "This doesn't seem right",
+      "color": "e4e669"
+    },
+    {
+      "name": "question",
+      "description": "Further information is requested",
+      "color": "d876e3"
+    },
+    {
+      "name": "wontfix",
+      "description": "This will not be worked on",
+      "color": "ffffff"
+    }
+  ],
+  "issues": [
+    {
+      "number": 1,
+      "id": "I_kwDOWM6y0s8AAAABm24nKA",
+      "title": "Editorial suggestion",
+      "url": "https://github.com/muhammad-usama-sardar/tls-mti-is-nul/issues/1",
+      "state": "CLOSED",
+      "author": "richsalz",
+      "authorAssociation": "NONE",
+      "assignees": [],
+      "labels": [],
+      "body": "I think saying \"there are no MTI algorithms\" is more clear than set to NULL. But that's an editorial thing, the WG can bikeshed over it :)",
+      "createdAt": "2026-12-09T18:17:24Z",
+      "updatedAt": "2026-12-09T20:07:37Z",
+      "closedAt": "2026-12-09T20:07:37Z",
+      "comments": []
+    }
+  ],
+  "pulls": []
+}
